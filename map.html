@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мапа магазинів</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    #map {
+      height: 80vh;
+      width: 90%;
+      margin: 20px auto;
+      border-radius: 10px;
+      border: 2px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="cart.html">Корзина</a>
+      <a href="map.html">Мапа</a>
+    </nav>
+    <div class="balance">Баланс: <span id="balance">0</span> ₴</div>
+    <button onclick="addCredits()">Взяти кредити</button>
+  </header>
+
+  <main>
+    <h1 style="text-align: center;">Наші магазини</h1>
+    <div id="map"></div>
+  </main>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+  <script>
+    const map = L.map('map').setView([49.0, 31.0], 6); // Центр України
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    const shops = [
+      {
+        name: "Магазин Київ",
+        coords: [50.4501, 30.5234],
+        image: "https://via.placeholder.com/150",
+        description: "Наш головний магазин у Києві. Найбільший вибір фідерів і спінінгів!"
+      },
+      {
+        name: "Магазин Львів",
+        coords: [49.8397, 24.0297],
+        image: "https://via.placeholder.com/150",
+        description: "Магазин у Львові — затишна локація поруч з центром міста."
+      },
+      {
+        name: "Магазин Дніпро",
+        coords: [48.4647, 35.0462],
+        image: "https://via.placeholder.com/150",
+        description: "Широкий асортимент поплавків та риболовних снастей у Дніпрі."
+      }
+    ];
+
+    shops.forEach(shop => {
+      const marker = L.marker(shop.coords).addTo(map);
+      marker.bindPopup(`
+        <strong>${shop.name}</strong><br/>
+        <img src="${shop.image}" alt="Фото магазину" width="150" /><br/>
+        ${shop.description}
+      `);
+    });
+  </script>
+</body>
+</html>
