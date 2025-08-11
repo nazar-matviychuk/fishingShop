@@ -105,3 +105,38 @@ function handleCheckout() {
     alert(`Недостатньо коштів. Потрібно ${total} ₴, у вас лише ${balance} ₴.`);
   }
 }
+
+document.querySelectorAll('.add-to-cart').forEach(button => {
+  button.addEventListener('click', function() {
+    const card = this.closest('.product-card');
+    const name = card.dataset.name;
+    const price = parseInt(card.dataset.price);
+    const image = card.dataset.image;
+
+    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+    cart.push({ name, price, image });
+    localStorage.setItem('cart', JSON.stringify(cart));
+    alert(`${name} додано в корзину!`);
+  });
+});
+
+// Для сторінки корзини
+if (document.getElementById('cart-items')) {
+  let cart = JSON.parse(localStorage.getItem('cart')) || [];
+  let container = document.getElementById('cart-items');
+  let total = 0;
+
+  cart.forEach(item => {
+    let card = document.createElement('div');
+    card.classList.add('product-card');
+    card.innerHTML = `
+      <img src="${item.image}" alt="${item.name}">
+      <h3>${item.name}</h3>
+      <p>Ціна: ${item.price} грн</p>
+    `;
+    container.appendChild(card);
+    total += item.price;
+  });
+
+  document.getElementById('total-price').textContent = `Разом: ${total} грн`;
+}

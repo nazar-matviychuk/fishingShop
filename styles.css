@@ -1,14 +1,17 @@
 /* Загальні стилі */
 body {
+  background-image:url("images/bg1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
   color: #333;
 }
 
 /* Хедер */
 header {
-  background-color: #00724e;
+  background-color: #005339;
   color: white;
   padding: 10px 20px;
   display: flex;
@@ -41,24 +44,29 @@ nav a:hover {
   justify-content: center;
   align-items: center;
   gap: 40px;
-  padding: 50px;
   flex-wrap: wrap; /* щоб не зламалося на мобілці */
+  margin-top: 260px;
+
 }
 
+
+
 .category-btn {
-  width: 300px;
-  height: 200px;
+  width: 400px;
+  height: 300px;
   font-size: 28px;
   font-weight: bold;
-  color: white;
+  font-family:Verdana, Geneva, Tahoma, sans-serif ;
+  color: rgb(243, 255, 244);
   border: none;
-  border-radius: 12px;
+  border-radius: 20px;
   background-size: cover;
   background-position: center;
   position: relative;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
-  transition: transform 0.3s ease;
-  cursor: pointer;
+  text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.9);
+  transition: transform 0.2s ease;
+  cursor:pointer;
+  
 }
 
 .category-btn:hover {
@@ -79,6 +87,43 @@ nav a:hover {
 }
 
 
+.katlo1-btn {
+  background-image: url('images/katlo.jpg');
+}
+
+.vudk1-btn {
+  background-image: url('images/vud1.jpg');
+}
+
+.osn1-btn {
+  background-image: url('images/osn1.jpg');
+}
+
+
+.katlo2-btn {
+  background-image: url('images/feddkat.jpg');
+}
+
+.vudk2-btn {
+  background-image: url('images/feedudch.jpg');
+}
+
+.osn2-btn {
+  background-image: url('images/osn2.jpg');
+}
+
+
+.katlo3-btn {
+  background-image: url('images/kat3.jpg');
+}
+
+.vudk3-btn {
+  background-image: url('images/vud3.jpg');
+}
+
+.osn3-btn {
+  background-image: url('images/osn3.jpg');
+}
 
 .main-buttons button:hover {
   background-color: #007c55;
@@ -179,7 +224,7 @@ button {
 }
 
 footer {
-  background-color: #00724e;
+  background-color: #003827;
   color: white;
   padding: 20px 0;
   margin-top: 495px;
@@ -215,3 +260,80 @@ footer {
 .footer-links a:hover {
   text-decoration: underline;
 }
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  max-width: 200px;
+  text-align: center;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.product-card button {
+  background-color: #00724e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.product-card button:hover {
+  background-color: #005f3e;
+}
+
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  justify-items: center;
+  padding: 20px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  width: 90%;
+  max-width: 250px;
+  text-align: center;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.product-card button {
+  background-color: #00724e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.product-card button:hover {
+  background-color: #005f3e;
+}
+
+
