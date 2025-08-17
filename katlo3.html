@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Поплавочні Котушки</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="cart.html">Корзина</a>
+      <a href="map.html">Мапа</a>
+    </nav>
+    <div class="balance">Баланс: <span id="balance">0</span> ₴</div>
+    <button onclick="addCredits()">Взяти кредити</button>
+  </header>
+
+  <main>
+    <h1>Поплавцеві Котушки</h1>
+    <div class="products">
+
+      <div class="product-card" data-name="Котушка Select Reflex 1500 4+1BB 5.2:1" data-price="576" data-image="images/ultegra.jpg">
+        <img src="images/select.jpg" alt="Котушка Select Reflex 1500 4+1BB 5.2:1">
+        <h3>Котушка Select Reflex 1500 4+1BB 5.2:1</h3>
+        <p>Ціна: 576 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Daiwa 24 Prorex X LT 2500" data-price="3500" data-image="images/daiwa23.jpg">
+        <img src="images/prorex.jpg" alt="Daiwa 24 Prorex X LT 2500">
+        <h3>Котушка Daiwa 24 Prorex X LT 2500</h3>
+        <p>Ціна: 3500 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Котушка Brain Classic 4000 4+1BB" data-price="990" data-image="images/twin.jpg">
+        <img src="images/classic.jpg" alt="Котушка Brain Classic 4000 4+1BB">
+        <h3>Котушка Brain Classic 4000 4+1BB</h3>
+        <p>Ціна: 990 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Котушка Okuma Aria 40A FD 1BB 5.0:1" data-price="1100" data-image="images/flagkat.jpg">
+        <img src="images/okuma.jpg" alt="Котушка Okuma Aria 40A FD 1BB 5.0:1">
+        <h3>Котушка Okuma Aria 40A FD 1BB 5.0:1</h3>
+        <p>Ціна: 1100 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Котушка Brain Phantom Match/Bolo Double Handle 1000 9+1BB" data-price="1550" data-image="images/vanq.jpg">
+        <img src="images/handle.jpg" alt="Котушка Brain Phantom Match/Bolo Double Handle 1000 9+1BB">
+        <h3>Котушка Brain Phantom Match/Bolo Double Handle 1000 9+1BB</h3>
+        <p>Ціна: 1550 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Котушка Salmo Diamond BP Spin 7 2000FD 6+1BB" data-price="1570" data-image="images/exceler.jpg">
+        <img src="images/salmo.jpg" alt="Котушка Salmo Diamond BP Spin 7 2000FD 6+1BB">
+        <h3>Котушка Salmo Diamond BP Spin 7 2000FD 6+1BB</h3>
+        <p>Ціна: 1570 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <p>📞 +380 (67) 123-45-67</p>
+        <p>📧 fishshop@example.com</p>
+        <p>🕐 Пн–Сб: 08:00–18:00</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

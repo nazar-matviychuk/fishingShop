@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Спінінгові Котушки</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="cart.html">Корзина</a>
+      <a href="map.html">Мапа</a>
+    </nav>
+    <div class="balance">Баланс: <span id="balance">0</span> ₴</div>
+    <button onclick="addCredits()">Взяти кредити</button>
+  </header>
+
+  <main>
+    <h1>Спінінгові Котушки</h1>
+    <div class="products">
+
+      <div class="product-card" data-name="Котушка Shimano Ultegra 5500 XT-D" data-price="7680" data-image="images/ultegra.jpg">
+        <img src="images/Ultegra.jpg" alt="Спінінг Shimano">
+        <h3>Котушка Shimano Ultegra 5500 XT-D</h3>
+        <p>Ціна: 7680 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Спінінг Daiwa 23 Ninja Feeder LT 6000SS" data-price="3600" data-image="images/daiwa23.jpg">
+        <img src="images/daiwa22.jpg" alt="Спінінг Daiwa">
+        <h3>Котушка Daiwa 23 Ninja Feeder LT 6000SS</h3>
+        <p>Ціна: 3600 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Котушка Shimano Twin Power FD C2000S" data-price="16000" data-image="images/twin.jpg">
+        <img src="images/twin.jpg" alt="Котушка Shimano Twin Power FD C2000S">
+        <h3>Котушка Shimano Twin Power FD C2000S</h3>
+        <p>Ціна: 16000 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Катушка Flagman Bullfish 2000" data-price="600" data-image="images/flagkat.jpg">
+        <img src="images/flagkat.jpg" alt="Катушка Flagman Bullfish 2000">
+        <h3>Катушка Flagman Bullfish 2000</h3>
+        <p>Ціна: 600 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name="Катушка Shimano Vanquish '23 FC 4000M" data-price="23000" data-image="images/vanq.jpg">
+        <img src="images/vanq.jpg" alt="Катушка Shimano Vanquish '23 FC 4000M">
+        <h3>Катушка Shimano Vanquish '23 FC 4000M</h3>
+        <p>Ціна: 23000 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+      <div class="product-card" data-name=" Daiwa '23 Exceler LT 3000-C" data-price="4300" data-image="images/exceler.jpg">
+        <img src="images/exceler.jpg" alt=" Daiwa '23 Exceler LT 3000-C">
+        <h3> Daiwa '23 Exceler LT 3000-C</h3>
+        <p>Ціна: 4300 грн</p>
+        <button class="add-to-cart">В корзину</button>
+      </div>
+
+    </div>
+  </main>
+
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <p>📞 +380 (67) 123-45-67</p>
+        <p>📧 fishshop@example.com</p>
+        <p>🕐 Пн–Сб: 08:00–18:00</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

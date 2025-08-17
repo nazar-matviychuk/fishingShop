@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Рибальський Магазин</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="cart.html">Корзина</a>
+      <a href="map.html">Мапа</a>
+    </nav>
+    <div class="balance">Баланс: <span id="balance">0</span> ₴</div>
+    <button onclick="addCredits()">Взяти кредити</button>
+  </header>
+
+  <main class="main-buttons">
+    <button class="category-btn katlo1-btn" onclick="location.href='katlo1.html'">Котушки</button>
+    <button class="category-btn vudk1-btn" onclick="location.href='spinning.html'">Вудилища</button>
+    <button class="category-btn osn1-btn" onclick="location.href='osn1.html'">Оснащення</button>
+  </main>
+
+    <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <p>📞 +380 (67) 123-45-67</p>
+        <p>📧 fishshop@example.com</p>
+        <p>🕐 Пн–Сб: 08:00–18:00</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

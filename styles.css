@@ -1,0 +1,339 @@
+/* Загальні стилі */
+body {
+  background-image:url("images/bg1.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Хедер */
+header {
+  background-color: #005339;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.balance {
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+/* Головна сторінка – кнопки категорій */
+
+
+.main-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap; /* щоб не зламалося на мобілці */
+  margin-top: 260px;
+
+}
+
+
+
+.category-btn {
+  width: 400px;
+  height: 300px;
+  font-size: 28px;
+  font-weight: bold;
+  font-family:Verdana, Geneva, Tahoma, sans-serif ;
+  color: rgb(243, 255, 244);
+  border: none;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.9);
+  transition: transform 0.2s ease;
+  cursor:pointer;
+  
+}
+
+.category-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Фонові зображення */
+.feeder-btn {
+  background-image: url('images/feder.jpg');
+}
+
+.spinning-btn {
+  background-image: url('images/spin.jpg');
+}
+
+.float-btn {
+  background-image: url('images/float.jpg');
+}
+
+
+.katlo1-btn {
+  background-image: url('images/katlo.jpg');
+}
+
+.vudk1-btn {
+  background-image: url('images/vud1.jpg');
+}
+
+.osn1-btn {
+  background-image: url('images/osn1.jpg');
+}
+
+
+.katlo2-btn {
+  background-image: url('images/feddkat.jpg');
+}
+
+.vudk2-btn {
+  background-image: url('images/feedudch.jpg');
+}
+
+.osn2-btn {
+  background-image: url('images/osn2.jpg');
+}
+
+
+.katlo3-btn {
+  background-image: url('images/kat3.jpg');
+}
+
+.vudk3-btn {
+  background-image: url('images/vud3.jpg');
+}
+
+.osn3-btn {
+  background-image: url('images/osn3.jpg');
+}
+
+.main-buttons button:hover {
+  background-color: #007c55;
+}
+
+/* Категорії товарів */
+.products {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.product {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product button {
+  background-color: #00724e;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product button:hover {
+  background-color: #005e3f;
+}
+
+/* Корзина */
+#cart-items {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#cart-items div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+#cart-items button {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#cart-items button:hover {
+  background-color: #c9302c;
+}
+
+main h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button {
+  font-family: inherit;
+}
+
+.btn1 {
+  width: 200px;
+  height: 100px;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 50px;
+  flex-wrap: wrap
+}
+
+footer {
+  background-color: #003827;
+  color: white;
+  padding: 20px 0;
+  margin-top: 495px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.footer-info p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  max-width: 200px;
+  text-align: center;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.product-card button {
+  background-color: #00724e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.product-card button:hover {
+  background-color: #005f3e;
+}
+
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  justify-items: center;
+  padding: 20px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  width: 90%;
+  max-width: 250px;
+  text-align: center;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.product-card button {
+  background-color: #00724e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.product-card button:hover {
+  background-color: #005f3e;
+}
+
+
